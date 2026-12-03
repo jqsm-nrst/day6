@@ -1,0 +1,438 @@
+/* Шрифт Inter, как на макете */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14px;
+  color: #111827;
+  background: #ececec;
+  padding: 0;
+}
+
+p, h1, h2, h3, h4 {
+  margin: 0;            
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul, ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.kolonki {
+  display: grid;
+  grid-template-columns: 56px 300px 1fr;
+  height: 100%;
+  background: #fff;
+  overflow: hidden;  
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  gap: 16px;
+  padding: 14px 0;
+  border-right: 1px solid #e5e7eb;
+}
+
+.logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;   
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 8px;
+}
+
+.nav-btn:hover {
+  background: #f3f4f6;
+}
+
+.nav-btn img {
+  width: 20px;
+  height: 20px;
+  opacity: 60%;
+}
+
+.down {
+  margin-top: auto;      
+}
+
+.profile {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #fbcfe8;
+}
+
+.profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       
+}
+
+
+.inbox {
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #e5e7eb;
+  min-height: 0;
+  overflow: hidden;          /* сам inbox не скроллится, скроллится только список */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;  
+  align-items: center;
+  padding: 14px 12px 10px;
+}
+
+.text p:first-child {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.text p:last-child {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.btn {
+  display: flex;
+  gap: 6px;
+}
+
+.btn button {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.btn button:hover {
+  background-color: #f3f4f6;
+}
+
+.btn img {
+  width: 20px;
+  height: 20px;
+  opacity: 60%;
+}
+
+.input {
+  padding: 0 12px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.input input {
+  width: 100%;
+  height: 32px;
+  padding: 0 12px;
+  font: inherit;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  outline: none;
+}
+
+.input input:focus {
+  border-color: #9ca3af;
+}
+
+.mail-list {
+  flex: 1;
+  min-height: 0;             /* без этого список не скроллится сам */
+  overflow-y: auto;
+  scrollbar-width: none;     /* скрыть скроллбар (Firefox, Chrome 121+) */
+}
+
+.mail-list::-webkit-scrollbar {
+  display: none;             /* скрыть скроллбар (Safari, старый Chrome) */
+}
+
+.mail-item {
+  border-bottom: 1px solid #e5e7eb;
+  cursor: pointer;
+}
+
+.mail-item:hover {
+  background: #f9fafb;
+}
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 12px;
+}
+
+.messages.active {
+  background: #f9fafb;
+}
+
+.name {
+  display: flex;
+  justify-content: space-between; 
+  font-size: 14px;
+}
+
+.name p:last-child {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.nedid {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.nedid h3 {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.nedid p {
+  font-size: 12px;
+  color: #4b5563;
+  line-height: 1.4;
+ 
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+
+.conversation {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 24px 0;
+  min-width: 0;
+  min-height: 0;
+}
+
+
+.breadcrumbs ol {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.breadcrumbs a {
+  color: #6b7280;
+}
+
+.breadcrumbs a:hover {
+  color: #111827;
+}
+
+.breadcrumbs li + li::before {
+  content: "›";
+  margin-right: 8px;
+  color: #9ca3af;
+}
+
+
+.conversation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.conversation-header h1 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.convknopki {
+  display: flex;
+  gap: 6px;
+}
+
+.ramkiknopki {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.ramkiknopki:hover {
+  background: #f3f4f6;
+}
+
+.ramkiknopki img {
+  width: 20px;
+  height: 20px;
+  opacity: 60%;
+}
+
+
+.last {
+  flex: 1;
+  overflow-y: auto;       
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.avatar {
+  position: relative;      
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar > img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #e5e7eb;
+}
+
+.email {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.email img {
+  width: 15px;
+  height: 15px;
+}
+
+.block {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.email p:first-child {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.email p:nth-child(2) {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.time {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+
+.kopsoz p {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;             
+  font-size: 14px;
+  line-height: 1.7;
+  color: #374151;
+  max-width: 75ch;  
+  white-space: pre-line;       
+}
+
+.lastlast {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lastheader p {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ush {
+  display: flex;
+  flex-wrap: wrap;         
+  gap: 6px;
+}
+
+.erekshe {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #374151;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.erekshe:hover {
+  background: #f3f4f6;
+}
+
+.erekshe img {
+  width: 18px;
+  height: 18px;
+}
+
+.nav-btn.active {
+  background: #f3f4f6;
+  border-radius: 8px;
+}
+
+@media (max-width: 800px) {
+  .kolonki {
+    grid-template-columns: 56px 1fr;
+  }
+
+  .conversation {
+    display: none;
+  }
+}
